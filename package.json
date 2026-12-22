@@ -1,0 +1,14 @@
+
+{
+  "name": "prime-day-server",
+  "version": "1.0.0",
+  "description": "Prime Day TradingView alert relay",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "ws": "^8.18.0"
+  }
+}
